@@ -1,0 +1,47 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+pubspec.lock
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-plugins-cache
+
+# Android/IntelliJ/Android Studio
+/.gradle/
+/.idea/
+/android/.gradle/
+/**/local.properties
+*.iml
+
+# iOS
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Flutter/App.framework
+ios/Flutter/engine.flx
+
+# macOS / Windows / Linux
+.DS_Store
+*.log
+*.lock
+*.tmp
+*.swp
+
+# VS Code
+.vscode/
+
+# Misc
+coverage/
+.flutter-plugins
+````markdown name=README.md
+```md
+# weather
+
+A Flutter project named "weather".
+
+## Run locally
+
+1. Install Flutter: https://flutter.dev
+2. From project root:
